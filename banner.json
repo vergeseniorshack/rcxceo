@@ -1,0 +1,11 @@
+{
+  "id": "sgi-christmas-2026",
+  "variant": "promo",
+  "title": "Happy Holidays from Steam Game Idler!",
+  "message": "To say thanks for a great year, we're giving away 6 months of SGI Pro! Hop into our Discord to enter the giveaway, and stick around for future giveaways.",
+  "ctaLabel": "Join the Discord",
+  "ctaUrl": "https://discord.gg/5kY2ZbVnZ8",
+  "asset": "christmas.webp",
+  "dismissal": "permanent",
+  "enabled": true
+}

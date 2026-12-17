@@ -1,0 +1,5 @@
+{
+  "title": "Inventory Manager",
+  "icon": "TbBuildingStore",
+  "pages": ["badge-crafting", "pricing-details", "marketplace-fees"]
+}
